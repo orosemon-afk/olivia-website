@@ -1,0 +1,136 @@
+.contact,
+.contact * {
+  box-sizing: border-box;
+}
+.contact {
+  background: #e3cd89;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.olivia-rosemond {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(--m3-display-medium-font-family, "Roboto-Bold", sans-serif);
+  font-size: var(--m3-display-medium-font-size, 45px);
+  line-height: var(--m3-display-medium-line-height, 52px);
+  font-weight: var(--m3-display-medium-font-weight, 700);
+  position: absolute;
+  left: 80px;
+  top: 77px;
+  width: 597px;
+  height: 76px;
+}
+.frame-1 {
+  display: flex;
+  flex-direction: row;
+  gap: 63px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  right: 80px;
+  top: 77px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.home {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --m3-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--m3-display-small-font-size, 36px);
+  line-height: var(--m3-display-small-line-height, 44px);
+  font-weight: var(--m3-display-small-font-weight, 400);
+  position: relative;
+  -webkit-text-stroke: 1px transparent;
+}
+.about {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --m3-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--m3-display-small-font-size, 36px);
+  line-height: var(--m3-display-small-line-height, 44px);
+  font-weight: var(--m3-display-small-font-weight, 400);
+  position: relative;
+}
+.contact2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --m3-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--m3-display-small-font-size, 36px);
+  line-height: var(--m3-display-small-line-height, 44px);
+  font-weight: var(--m3-display-small-font-weight, 400);
+  position: relative;
+}
+.olivia-rosemond-university-of-maryland-fall-2025 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 50px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+  position: absolute;
+  left: 459px;
+  top: 877px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 41px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 1308px;
+  position: absolute;
+  left: 76px;
+  top: 202px;
+}
+.contact-us {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 65px;
+  line-height: 64px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.reach-out-to-the-course-team-for-support-or-inquiries {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+  position: relative;
+  -webkit-text-stroke: 1px transparent;
+}
+.professor-contact-paul-t-shapiro-pshapiro-umd-edu-ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 40px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+  position: relative;
+  width: 768px;
+  height: 381px;
+}

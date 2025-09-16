@@ -1,0 +1,149 @@
+.about,
+.about * {
+  box-sizing: border-box;
+}
+.about {
+  background: #e3cd89;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.olivia-rosemond {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(--m3-display-medium-font-family, "Roboto-Bold", sans-serif);
+  font-size: var(--m3-display-medium-font-size, 45px);
+  line-height: var(--m3-display-medium-line-height, 52px);
+  font-weight: var(--m3-display-medium-font-weight, 700);
+  position: absolute;
+  left: 80px;
+  top: 77px;
+  width: 597px;
+  height: 76px;
+}
+.frame-1 {
+  display: flex;
+  flex-direction: row;
+  gap: 63px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  right: 80px;
+  top: 77px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.home {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --m3-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--m3-display-small-font-size, 36px);
+  line-height: var(--m3-display-small-line-height, 44px);
+  font-weight: var(--m3-display-small-font-weight, 400);
+  position: relative;
+  -webkit-text-stroke: 1px transparent;
+}
+.about2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --m3-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--m3-display-small-font-size, 36px);
+  line-height: var(--m3-display-small-line-height, 44px);
+  font-weight: var(--m3-display-small-font-weight, 400);
+  position: relative;
+}
+.contact {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --m3-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--m3-display-small-font-size, 36px);
+  line-height: var(--m3-display-small-line-height, 44px);
+  font-weight: var(--m3-display-small-font-weight, 400);
+  position: relative;
+}
+.olivia-rosemond-university-of-maryland-fall-2025 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 50px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+  position: absolute;
+  left: 459px;
+  top: 877px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 41px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 1308px;
+  position: absolute;
+  left: 76px;
+  top: 200px;
+}
+.budt-748-industry-practicum {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 65px;
+  line-height: 64px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.budt-48-is-a-capstone-class-is-designed-as-an-industry-sponsored-practicum-project-it-has-two-main-objectives-first-the-course-provides-students-an-opportunity-to-work-on-a-real-world-project-where-they-will-work-with-a-sponsoring-firm-to-use-information-technology-to-solve-a-real-world-business-problem-second-the-capstone-will-develop-student-skills-in-interacting-with-real-world-business-technology-stakeholders-navigating-technology-organizations-and-presenting-technology-based-solutions-to-business-operations-and-technology-executives-of-sponsoring-firms {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+  height: 154px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  -webkit-text-stroke: 1px transparent;
+}
+.semester-details-fall-2025-professor-paul-t-shapiro-teaching-assistants-abhi-gupta-samiha-meah-zam-mozumder {
+  color: #ffffff;
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+  position: relative;
+  width: 768px;
+  height: 169px;
+}
+.semester-details-fall-2025-professor-paul-t-shapiro-teaching-assistants-abhi-gupta-samiha-meah-zam-mozumder-span {
+  font-family: "Montserrat-Bold", sans-serif;
+  font-weight: 700;
+}
+.semester-details-fall-2025-professor-paul-t-shapiro-teaching-assistants-abhi-gupta-samiha-meah-zam-mozumder-span2 {
+  font-family: "Montserrat-Regular", sans-serif;
+}
